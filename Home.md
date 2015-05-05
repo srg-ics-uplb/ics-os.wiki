@@ -1,1 +1,0 @@
-Welcome to ICS-OS Wiki!
