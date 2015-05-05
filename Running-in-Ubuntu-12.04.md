@@ -1,0 +1,59 @@
+# How to run ICS-OS inside Ubuntu 12.04
+
+I suggest three ways to run ICS-OS inside Ubuntu 12.04 and show you how to do it, in order of preference: Via qemu/KVM, VirtualBox, and Bochs.
+
+Comments, questions, and suggestions for clarifications are welcome.
+
+---
+
+## qemu/kvm
+
+Among the three options, KVM should give the fastest hardware emulation, provided you have rather modern hardware. It is also rather simple to get started, when compared with bochs and VBox.
+
+### Installation
+```
+sudo apt-get install qemu-kvm
+```
+
+### Running
+```
+qemu-system-i386 -fda ics-os-floppy.img
+```
+
+---
+
+## VirtualBox
+
+### Installation
+```
+sudo apt-get install virtualbox-ose
+```
+
+### Running
+  1. Launch the VirtualBox GUI from the Unity Dash.
+  1. Click "New". This should bring up the "New Virtual Machine Wizard".
+  1. Put in the Name and OS Type that you wish. Whatever you choose is not important to getting the Virtual Machine (VM) running properly, just choose whatever you feel best describes ICS-OS.
+  1. A base memory size of 64MB should be ok.
+  1. Uncheck the "Start-up Disk" checkbox.
+  1. You should now see your VM in the list. Right-click on it and select "Settings".
+  1. Add a Floppy Disk Drive (FDD) by clicking On the "Storage" option in the list pane, then click on the "Add Controller" symbol on the bottom of the Storage Tree pane. Click on "Add Floppy Controller".
+> > ![http://i.imgur.com/hr8F8pp.png](http://i.imgur.com/hr8F8pp.png)
+  1. Click on the plus icon to the right of the new floppy controller and point to the ICS-OS image file.
+  1. You may now start the Virtual Machine.
+
+---
+
+## Bochs
+Bochs is a bit tricky to get to run, but ICS-OS has been traditionally run and tested using Bochs.
+### Installation
+The simplest way to install Bochs and whatever other Bochs modules might be needed in the future:
+```
+sudo apt-get install bochs*
+```
+
+### Running
+Go to the project directory and run
+```
+bochs
+```
+The bochsrc file included in the project tarball should take care of the bochs configuration needed.
