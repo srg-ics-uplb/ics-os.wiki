@@ -43,7 +43,7 @@ int main()
 ```
 
 Replace the contents of `Makefile` with the following. (NOTE: When using 64-bit systems please read 
-[Building on 64 bit Ubuntu 14.04](https://github.com/srg-ics-uplb/ics-os/wiki/Building-on-64-bit-Ubuntu-14.04)
+[Building on 64 bit Ubuntu 14.04](https://github.com/srg-ics-uplb/ics-os/wiki/Building-on-64-bit-Ubuntu-14.04))
 
 ```
 CC=gcc
