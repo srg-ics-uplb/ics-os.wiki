@@ -42,7 +42,7 @@ int main()
 }
 ```
 
-Replace the contents of `Makefile` with the following (NOTE: When building on 64-bit Ubuntu 14.04 machines, add -m32 in CFLAGS):
+Replace the contents of `Makefile` with the following. 
 
 ```
 CC=gcc
