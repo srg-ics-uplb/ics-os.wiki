@@ -8,7 +8,7 @@ $sudo dd if=ics-os-floppy of=/dev/fd0 bs=2880
 ```
 If the write is successful, test the floppy by rebooting your PC. Make sure that the floppy comes first in the boot device priority in the BIOS setup.
 
-## qemu/kvm
+## Virtual: qemu/kvm
 
 KVM should give the fastest hardware emulation, provided you have rather modern hardware. It is also rather simple to get started, when compared with bochs and VBox.
 
