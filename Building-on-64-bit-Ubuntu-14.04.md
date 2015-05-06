@@ -1,3 +1,11 @@
+####Introduction
+Most computers nowadays are 64-bit systems. ICS-OS however is a 32-bit operating system. In order to build ICS-OS on 64-bit systems, the compiler/linker should generate 32-bit codes. In 64-bit Ubuntu 14.04, GCC by default use 64-bit. 
+
+
+
+
+####Steps
+
 1. Install gcc-multilib.
     
     `$sudo apt-get install gcc-multilib`
