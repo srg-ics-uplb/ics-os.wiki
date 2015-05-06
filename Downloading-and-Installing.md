@@ -4,7 +4,7 @@ ICS-OS fits in a single 1.44MB floppy disk. The fastest way to test ICS-OS is to
 
 In linux, you can use the ` dd ` command
 ```
-#dd if=ics-os-floppy of=/dev/fd0 bs=2880
+$sudo dd if=ics-os-floppy of=/dev/fd0 bs=2880
 ```
 If the write is successful, test the floppy by rebooting your PC. Make sure that the floppy comes first in the boot device priority in the BIOS setup.
 
