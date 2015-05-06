@@ -1,9 +1,5 @@
 (Work in progress...)
 
-**Table of Contents**
-
-
-
 # 1. Introduction
 This guide is for software developers who would like to develop applications for ics-os.
 It is assumed in this guide that you have downloaded a copy of the source code for ics-os and has successfully run ics-os on an emulator.
@@ -46,7 +42,7 @@ int main()
 }
 ```
 
-Replace the contents of `Makefile` with the following:
+Replace the contents of `Makefile` with the following (NOTE: When building on 64-bit Ubuntu 14.04 machines, add -m32 in CFLAGS):
 
 ```
 CC=gcc
