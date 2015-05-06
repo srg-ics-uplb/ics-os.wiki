@@ -19,8 +19,8 @@ Kernel32.bin:
 	ld -melf_i386  -T lscript.txt -Map mapfile.txt
 ```
 Notice the "-m32" flag and the "-melf_i386" in Makefile.Ubuntu_14.04_x86_64. This is the 
-main difference between the two Makefiles.
-
+main difference between the two Makefiles. "-m32" tells the compiler to generate 32-bit code and 
+"-melf_i386" tells the linker to generate 32-bit executables.
 
 ####Steps
 
