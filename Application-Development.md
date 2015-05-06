@@ -83,7 +83,3 @@ Run `qemu`
 ```
 $qemu-system-i386 -fda ics-os-floppy.img
 ```
-
-Below is a screenshot of the application in bochs.
-
-[http://ics-os.googlecode.com/svn/trunk/ics-os/greeter.jpg](http://ics-os.googlecode.com/svn/trunk/ics-os/greeter.jpg)
