@@ -2,7 +2,7 @@
 
 # 1. Introduction
 This guide is for software developers who would like to develop applications for ics-os.
-It is assumed in this guide that you have downloaded a copy of the source code for ics-os and has successfully run ics-os on an emulator (see [Downloading and Installing](https://github.com/srg-ics-uplb/ics-os/wiki/Downloading-and-Installing).
+It is assumed in this guide that you have downloaded a copy of the source code for ics-os and has successfully run ics-os on an emulator (see [Downloading and Installing](https://github.com/srg-ics-uplb/ics-os/wiki/Downloading-and-Installing)).
 
 In the ics-os directory you will find two folders relevant to application development,
 `sdk` and `contrib`.
