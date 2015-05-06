@@ -1,5 +1,5 @@
 # How to run ICS-OS inside Ubuntu 12.04
-(lifted from Google Code project. Originally written by Ludwig Johann B. Tirazona)
+(lifted from ICS-OS Google Code project page. Originally written by Ludwig Johann B. Tirazona)
 
 I suggest three ways to run ICS-OS inside Ubuntu 12.04 and show you how to do it, in order of preference: Via qemu/KVM, VirtualBox, and Bochs.
 
