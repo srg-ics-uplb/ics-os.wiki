@@ -14,12 +14,12 @@ KVM should give the fastest hardware emulation, provided you have rather modern 
 
 ### Installation
 ```
-sudo apt-get install qemu-kvm
+$sudo apt-get install qemu-kvm
 ```
 
 ### Running
 ```
-qemu-system-i386 -fda ics-os-floppy.img
+$qemu-system-i386 -fda ics-os-floppy.img
 ```
 
 ---
