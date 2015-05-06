@@ -1,4 +1,4 @@
-1. Install gcc-multilib
+1. Install gcc-multilib.
     
     `$sudo apt-get install gcc-multilib`
 
