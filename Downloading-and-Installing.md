@@ -1,4 +1,4 @@
-## Floppy Install
+## Physical: Floppy
 
 ICS-OS fits in a single 1.44MB floppy disk. The fastest way to test ICS-OS is to download the latest floppy disk <a href='https://github.com/srg-ics-uplb/ics-os/raw/master/ics-os/ics-os-floppy.img'>image</a> and write it directly to a floppy disk.
 
