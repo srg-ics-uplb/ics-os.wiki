@@ -1,9 +1,5 @@
 (Work in progress...)
 
-**Table of Contents**
-
-
-
 # 1. Introduction
 This guide is for software developers who would like to work on the source code of
 ics-os. The suggested development platform is a linux box with the following tools installed.
@@ -14,19 +10,18 @@ ics-os. The suggested development platform is a linux box with the following too
   * mount
   * bochs/qemu
   * nasm
-  * subversion (optional)
+  * git
 
-Instructions for installing the above packages differ from one linux distribution to another. Consult the documentation for the distribution that you use.
+Instructions for installing the above packages differ from one linux distribution to another. Consult the documentation for the distribution that you use. (NOTE: This guide assumes a 32-bit development machine).
 
 For Ubuntu users, the following commands will install the required packages.
 ```
 $sudo apt-get update
 $sudo apt-get install build-essential
 $sudo apt-get install nasm
-$sudo apt-get install bochs
-$sudo apt-get install qemu
+$sudo apt-get install qemu-kvm
 $sudo apt-get install tcc
-$sudo apt-get install subversion
+$sudo apt-get install git
 ```
 
 The main target audience for this guide are students learning systems programming and OS kernel programming.
