@@ -83,3 +83,10 @@ Run `qemu`
 ```
 $qemu-system-i386 -fda ics-os-floppy.img
 ```
+When inside ics-os, go to the apps folder and run greeter.exe
+
+```
+/icsos/ %cd apps
+/icsos/apps/ %greeter.exe 
+
+```
