@@ -76,15 +76,14 @@ $make install
 Install application in ics-os disk image.
 ```
 $cd ../../
-#make install
+$sudo make install
 ```
 
-Run `bochs`
+Run `qemu`
 ```
-$bochs -q
+$qemu-system-i386 -fda ics-os-floppy.img
 ```
 
 Below is a screenshot of the application in bochs.
 
-
-![http://ics-os.googlecode.com/svn/trunk/ics-os/greeter.jpg](http://ics-os.googlecode.com/svn/trunk/ics-os/greeter.jpg)
+[http://ics-os.googlecode.com/svn/trunk/ics-os/greeter.jpg](http://ics-os.googlecode.com/svn/trunk/ics-os/greeter.jpg)
