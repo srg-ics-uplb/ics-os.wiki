@@ -28,7 +28,7 @@ main differences from the original Makefile. "-m32" tells the compiler to genera
     
     `$sudo apt-get install gcc-multilib`
 
-2. Download the latest release, currently this is v050615.
+2. Download the [latest](https://github.com/srg-ics-uplb/ics-os/releases/latest) release, currently this is v050615.
 3. Overwrite Makefile with Makefile.Ubuntu_14.04_x86_64 as shown. Note that you should overwrite only the Makefile in the 'kernel' directory not the main Makefile. You do this also for contributed apps.
 
     `$cp Makefile.Ubuntu_14.04_x86_64 Makefile`
