@@ -33,33 +33,33 @@ You can also access the latest snapshot of the source tree via Subversion by fol
 # 3. Building the Source Code
 Building the source code for the kernel and the distribution disk is accomplished using ` make `. Make sure you perform steps 3-5 every time you make changes in the source code.
 
-  1. First extract the source distribution .tar.gz.
+  a. First extract the source distribution .tar.gz.
 ```
 $tar xzvf ics-os-121808.tar.gz
 ```
-  1. Next, go inside the directory of the extracted source.
+  b. Next, go inside the directory of the extracted source.
 ```
 $cd ics-os
 ```
-  1. Remove binary files.
+  c. Remove binary files.
 ```
 $make clean
 ```
-  1. Build the kernel.
+  d. Build the kernel.
 ```
 $make
 ```
-  1. Create the distribution floppy image. Make sure that you have root privileges(use the `su` or `sudo` command).
+  e. Create the distribution floppy image. Make sure that you have root privileges(use the `su` or `sudo` command).
 ```
 #make install
 ```
-  1. Test the distribution floppy image. This does not require root privileges.
+  f. Test the distribution floppy image. This does not require root privileges.
 ```
 $bochs -q
 
 or
 
-$qemu -fda ics-os-floppy.img
+$qemu-system-i386 -fda ics-os-floppy.img
 ```
 
 
