@@ -65,6 +65,7 @@ $qemu -fda ics-os-floppy.img
 
 # 4. Source Code Directory Structure
 Top level directories.
+
 | **Directory** | **Description** |
 |:--------------|:----------------|
 |`apps/`        |Executables of application programs |
@@ -78,6 +79,7 @@ Top level directories.
 |`sdk/`         |Libraries for application development|
 
 Kernel source directories.
+
 | **Directory** | **Description** |
 |:--------------|:----------------|
 |`console/`     |Sources for the main shell|
