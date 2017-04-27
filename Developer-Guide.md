@@ -22,6 +22,7 @@ $sudo apt-get install nasm
 $sudo apt-get install qemu-kvm
 $sudo apt-get install tcc
 $sudo apt-get install git
+$sudo apt-get install gcc-multilib
 ```
 
 The main target audience for this guide are students learning systems programming and OS kernel programming.
