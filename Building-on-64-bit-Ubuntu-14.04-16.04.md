@@ -15,7 +15,7 @@ Kernel32.bin:
 Updated Makefile.Ubuntu_14.04_x86_64:
 ```
 CC=gcc
-CFLAGS=-m32 -w -nostdlib -fno-builtin -ffreestanding -c
+CFLAGS=-fgnu89-inline -m32 -w -nostdlib -fno-builtin -ffreestanding -c
 ...
 Kernel32.bin:
 	ld -melf_i386  -T lscript.txt -Map mapfile.txt
