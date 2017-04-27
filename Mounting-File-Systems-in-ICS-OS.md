@@ -8,7 +8,7 @@ The image must first be mounted:
     $mkdir mntc
     $sudo mount c.img mntc -tmsdos -oloop
 
-You can now add files(use sudo) in mnt. Once done, unmount.
+You can now add files(use sudo to copy) in mnt. Once done, unmount.
 
     $sudo umount mnt
 
