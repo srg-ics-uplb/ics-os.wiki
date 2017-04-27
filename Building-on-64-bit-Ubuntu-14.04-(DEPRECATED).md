@@ -1,4 +1,4 @@
-Make file no longer supports 32-bit build environment.
+# We no longer support 32-bit build environment.
 
 #### Introduction
 
