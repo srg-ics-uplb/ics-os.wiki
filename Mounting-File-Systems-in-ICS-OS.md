@@ -5,8 +5,12 @@ ICS-OS boots from a floppy image which is about 1.44M in size. For student proje
 ### Adding files to the image
 The image must first be mounted:
 
-    mkdir mnt
-    mount c.img mnt -tmsdos -oloop
+    $mkdir mnt
+    $sudo mount c.img mnt -tmsdos -oloop
+
+You can now add files in mnt. Once done, unmount.
+
+    $sudo umount mnt
 
 
 
