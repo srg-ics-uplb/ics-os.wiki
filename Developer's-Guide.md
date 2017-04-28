@@ -12,7 +12,7 @@ ics-os. The suggested development platform is a linux box with the following too
   * nasm
   * git
 
-Instructions for installing the above packages differ from one linux distribution to another. Consult the documentation for the distribution that you use. (NOTE: This guide assumes a 32-bit development machine).
+Instructions for installing the above packages differ from one linux distribution to another. Consult the documentation for the distribution that you use. (NOTE: This guide assumes a 64-bit development machine).
 
 For Ubuntu users, the following commands will install the required packages.
 ```
