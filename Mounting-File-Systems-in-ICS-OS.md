@@ -17,7 +17,7 @@ You can now add files(use sudo to copy) in mnt. Once done, unmount.
     $qemu-system-i386 -fda ics-os-floppy -hda c.img -boot a
 
 ### Mounting the image 
-Withtin ICS-OS, first identify the device name.
+Within ICS-OS, first identify the device name.
 
     %lsdev
 
