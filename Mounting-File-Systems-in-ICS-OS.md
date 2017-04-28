@@ -24,6 +24,8 @@ Withtin ICS-OS, first identify the device name.
 Do the mount
 
     %mount fat hdp0 mnt
+    %cd mnt
+    %ls
 
     
 
