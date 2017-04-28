@@ -12,7 +12,19 @@ You can now add files(use sudo to copy) in mnt. Once done, unmount.
 
     $sudo umount mnt
 
-### Starting QEMU with the image
+### Starting ICS-OS with the extra disk image
+
+    $qemu-system-i386 -fda ics-os-floppy -hda c.img -boot a
 
 ### Mounting the image 
+Withtin ICS-OS, first identify the device name.
+
+    %lsdev
+
+Do the mount
+
+    %mount fat hdp0 mnt
+
+    
+
 
