@@ -8,9 +8,9 @@ The image must first be mounted:
     $mkdir mntc
     $sudo mount c.img mntc -tmsdos -oloop
 
-You can now add files(use sudo to copy) in mnt. Once done, unmount.
+Once mounted, you can now add files (use sudo to copy) in the mntc folder. Once done, unmount mntc.
 
-    $sudo umount mnt
+    $sudo umount mntc
 
 ### Starting ICS-OS with the extra disk image
 
