@@ -27,6 +27,6 @@ Do the mount
     %cd mnt
     %ls
 
-NOTE: Always perform mount every time you start/restart ICS-OS.    
+NOTE: Always perform mount every time you start/restart ICS-OS. Also, the mounted filesystem is READ-ONLY.  
 
 
