@@ -5,7 +5,7 @@ This guide is for software developers who would like to work on the source code 
 ics-os. The suggested development platform is a linux box with the following tools installed.
 
   * make
-  * gcc/tcc
+  * gcc(v4.8)/tcc
   * GNU binutils (ld, strip)
   * mount
   * bochs/qemu
