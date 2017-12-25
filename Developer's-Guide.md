@@ -12,30 +12,27 @@ ics-os. The suggested development platform is a linux box with the following too
   * nasm
   * git
 
-Instructions for installing the above packages differ from one linux distribution to another. Consult the documentation for the distribution that you use. (NOTE: This guide assumes a 64-bit development machine).
+Instructions for installing the above packages differ from one linux distribution to another. Consult the documentation for the distribution that you use. (NOTE: This guide assumes a **64-bit Ubuntu 16.04** development machine).
 
 For Ubuntu users, the following commands will install the required packages.
 ```
 $sudo apt-get update
-$sudo apt-get install build-essential
-$sudo apt-get install nasm
-$sudo apt-get install qemu-kvm
-$sudo apt-get install tcc
-$sudo apt-get install git
-$sudo apt-get install gcc-multilib
+$sudo apt-get install build-essential nasm qemu-kvm tcc git gcc-multilib
+
 ```
 
 The main target audience for this guide are students learning systems programming and OS kernel programming.
 
 # 2. Obtaining the Source Code
-(to follow)
+
+$wget https://github.com/srg-ics-uplb/ics-os/archive/v20170427.tar.gz
 
 # 3. Building the Source Code
 Building the source code for the kernel and the distribution disk is accomplished using ` make `. Make sure you perform steps 3-5 every time you make changes in the source code.
 
   1) First extract the source distribution .tar.gz.
 ```
-$tar xzvf ics-os-121808.tar.gz
+$tar xzvf v20170427.tar.gz
 ```
   2) Next, go inside the directory of the extracted source.
 ```
@@ -55,13 +52,9 @@ $make
 ```
   6) Test the distribution floppy image. This does not require root privileges.
 ```
-$bochs -q
-
-or
-
 $qemu-system-i386 -fda ics-os-floppy.img
-```
 
+```
 
 # 4. Source Code Directory Structure
 Top level directories.
