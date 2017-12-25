@@ -240,23 +240,23 @@ The file `kernel/startup/startup.asm` enables the 32-bit protected mode of x86, 
 # 8. kernel32.c
 The file `kernel/kernel32.c` is the main entry point of the ics-os. The following steps are performed in `main()`
   1. Program IRQ lines for timer, keyboard, and floppy [program8259()](https://github.com/srg-ics-uplb/ics-os/blob/2fded9cb5280ba7688d145195b98142772b785cf/ics-os/kernel/hardware/chips/irqhandlers.c#L99)
-  1. Set up the interrupt descriptor table [setdefaulthandlers()](http://code.google.com/p/ics-os/source/browse/trunk/ics-os/kernel/hardware/chips/irqhandlers.c)
+  1. Set up the interrupt descriptor table [setdefaulthandlers()](https://github.com/srg-ics-uplb/ics-os/blob/2fded9cb5280ba7688d145195b98142772b785cf/ics-os/kernel/hardware/chips/irqhandlers.c#L384)
   1. Obtain boot device and memory information from GRUB
-  1. Initialize memory subsystem [mem\_init()](http://code.google.com/p/ics-os/source/browse/trunk/ics-os/kernel/memory/dexmem.c)
-  1. Sets the current process to the kernel process _sPCB_. This structure will be initialized at a later stage
-  1. Setup context switch timer [dex32\_set\_timer()](http://code.google.com/p/ics-os/source/browse/trunk/ics-os/kernel/stdlib/time.c)
+  1. Initialize memory subsystem [mem\_init()](https://github.com/srg-ics-uplb/ics-os/blob/2fded9cb5280ba7688d145195b98142772b785cf/ics-os/kernel/memory/dexmem.c#L895)
+  1. Sets the current process to the kernel process `_sPCB_`. This structure will be initialized at a later stage
+  1. Setup context switch timer [dex32\_set\_timer()](https://github.com/srg-ics-uplb/ics-os/blob/2fded9cb5280ba7688d145195b98142772b785cf/ics-os/kernel/stdlib/time.c#L204)
   1. Initialize bridge manager
   1. Initialize virtual console manager
   1. Initialize kernel virtual console for kernel messages
 
-After the above operations, memory access should be save. Control is transferred to the `dex32_startup()` function.
+After the above operations, memory access should be saved. Control is transferred to the `dex32_startup()` function.
 
   1. Print CPU information
   1. Print available memory
   1. Initialize extension manager
   1. Initialize device manager
   1. Register memory manager and memory allocator
-  1. Initialize malloc() provider
+  1. Initialize `malloc()` provider
   1. Initialize ports
   1. Initialize kernel api
   1. Initialize process manager and start the task switcher
