@@ -7,7 +7,7 @@ It is assumed in this guide that you have downloaded a copy of the source code f
 In the ics-os directory you will find two folders relevant to application development,
 `sdk` and `contrib`.
 
-# 2. Tutorial
+# 2. Example
 Let us write an application that prompts the user to enter his name and greet the user.
 
 Go to the `contrib` folder in ics-os.
@@ -41,9 +41,7 @@ int main()
    return 0;
 }
 ```
-
 Replace the contents of `Makefile` with the following. (NOTE: When using 64-bit systems please read 
-[Building on 64 bit Ubuntu 14.04](https://github.com/srg-ics-uplb/ics-os/wiki/Building-on-64-bit-Ubuntu-14.04))
 
 ```
 CC=gcc
