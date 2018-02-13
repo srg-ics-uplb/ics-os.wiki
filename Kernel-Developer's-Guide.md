@@ -1,4 +1,5 @@
 Second Semester 2017-2018
+
 (Work in progress...)
 
 # 1. Introduction
@@ -25,7 +26,7 @@ The main target audience for this guide are students learning systems programmin
 
 # 2. Obtaining the Source Code
 ```
-git clone https://github.com/srg-ics-uplb/ics-os.git
+$git clone https://github.com/srg-ics-uplb/ics-os.git
 ```
 
 # 3. Building the Source Code
@@ -33,7 +34,7 @@ Building the source code for the kernel and the distribution disk is accomplishe
 
   1) Next, go inside the directory of the extracted source.
 ```
-$cd ics-os
+$cd ics-os/ics-os
 ```
   2) Remove binary files.
 ```
@@ -49,7 +50,7 @@ $make
 ```
   5) Test the distribution floppy image. This does not require root privileges.
 ```
-$qemu-system-i386 -fda ics-os-floppy.img
+$qemu-system-i386 -fda ics-os-floppy.img -boot a
 ```
 
 # 4. Source Code Directory Structure
