@@ -1,3 +1,4 @@
+Second Semester 2017-2018
 (Work in progress...)
 
 # 1. Introduction
@@ -24,8 +25,9 @@ $sudo apt-get install build-essential nasm qemu-kvm tcc git gcc-multilib
 The main target audience for this guide are students learning systems programming and OS kernel programming.
 
 # 2. Obtaining the Source Code
-
-$wget https://github.com/srg-ics-uplb/ics-os/archive/v20170427.tar.gz
+```
+git clone https://github.com/srg-ics-uplb/ics-os.git
+```
 
 # 3. Building the Source Code
 Building the source code for the kernel and the distribution disk is accomplished using ` make `. Make sure you perform steps 3-5 every time you make changes in the source code.
