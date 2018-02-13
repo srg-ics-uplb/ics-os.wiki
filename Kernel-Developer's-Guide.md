@@ -19,7 +19,6 @@ For Ubuntu users, the following commands will install the required packages.
 ```
 $sudo apt-get update
 $sudo apt-get install build-essential nasm qemu-kvm tcc git gcc-multilib
-
 ```
 
 The main target audience for this guide are students learning systems programming and OS kernel programming.
@@ -32,30 +31,25 @@ git clone https://github.com/srg-ics-uplb/ics-os.git
 # 3. Building the Source Code
 Building the source code for the kernel and the distribution disk is accomplished using ` make `. Make sure you perform steps 3-5 every time you make changes in the source code.
 
-  1) First extract the source distribution .tar.gz.
-```
-$tar xzvf v20170427.tar.gz
-```
-  2) Next, go inside the directory of the extracted source.
+  1) Next, go inside the directory of the extracted source.
 ```
 $cd ics-os
 ```
-  3) Remove binary files.
+  2) Remove binary files.
 ```
 $make clean
 ```
-  4) Build the kernel.
+  3) Build the kernel.
 ```
 $make
 ```
-  5) Create the distribution floppy image. Make sure that you have root privileges(use the `su` or `sudo` command).
+  4) Create the distribution floppy image. Make sure that you have root privileges(use the `su` or `sudo` command).
 ```
 #make install
 ```
-  6) Test the distribution floppy image. This does not require root privileges.
+  5) Test the distribution floppy image. This does not require root privileges.
 ```
 $qemu-system-i386 -fda ics-os-floppy.img
-
 ```
 
 # 4. Source Code Directory Structure
