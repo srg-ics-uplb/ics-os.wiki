@@ -46,7 +46,7 @@ $make
 ```
   4) Create the distribution floppy image. Make sure that you have root privileges(use the `su` or `sudo` command).
 ```
-#make install
+$sudo make install
 ```
   5) Test the distribution floppy image. This does not require root privileges.
 ```
