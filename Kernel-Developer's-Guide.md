@@ -30,7 +30,7 @@ $git clone https://github.com/srg-ics-uplb/ics-os.git
 ```
 
 # 3. Building the Source Code
-Building the source code for the kernel and the distribution disk is accomplished using ` make `. Make sure you perform steps 3-5 every time you make changes in the source code.
+Building the source code for the kernel and the distribution disk is accomplished using ` make `. Make sure you perform steps 2-4 every time you make changes in the source code.
 
   1) Next, go inside the directory of the extracted source.
 ```
