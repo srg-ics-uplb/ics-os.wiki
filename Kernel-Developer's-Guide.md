@@ -1,5 +1,3 @@
-Second Semester 2017-2018
-
 (Work in progress...)
 
 # 1. Introduction
@@ -91,7 +89,7 @@ Kernel source directories.
 
 
 # 5. A Hello World Example
-This section describes an example on how to modify ics-os, specifically the kernel by adding a `hello` command which displays a message. After extracting the sources, open the file on a text editor `kernel/console/console.c` from the top level directory of the extracted source. Locate the function
+This section describes an example on how to modify ics-os, specifically the kernel by adding a `hello` command which displays a message. After extracting the sources, open the file `kernel/console/console.c` on a text editor from the top level directory of the extracted source. Locate the function
 `int console_execute(const char *str)`. Find the code fragment before the START comment line in the code fragment below. Then insert the code fragment between the START and END comment lines on the location as shown below. Note that the code fragment between the START and END comment lines is not present on the original body of the function.
 
 ```
@@ -117,7 +115,7 @@ This section describes an example on how to modify ics-os, specifically the kern
 
 ```
 
-Perform steps 3-5 of Section 3 to build the source. You should see something similar to the figure below after typing `hello` on the command prompt and pressing enter.
+Perform steps 2-4 of Section 3 to build the source. You should see something similar to the figure below after typing `hello` on the command prompt and pressing enter.
 
 ![http://ics-os.googlecode.com/svn/trunk/ics-os/kernel/docs/figure01.png](http://ics-os.googlecode.com/svn/trunk/ics-os/kernel/docs/figure01.png)
 
@@ -232,16 +230,17 @@ The final kernel image `Kernel32.bin` is then gzipped into `vmdex` to conserve s
 
 
 # 7. startup.asm
-The file `kernel/startup/startup.asm` enables the 32-bit protected mode of x86, enables the A20 line, and transfers control to the `main()` function in `kernel32.c`.
+The file [`kernel/startup/startup.asm`](https://github.com/srg-ics-uplb/ics-os/blob/devel/ics-os/kernel/startup/startup.asm) enables the 32-bit protected mode of x86, enables the A20 line, and transfers control to the `main()` function in `kernel32.c`. [Here](http://www.brokenthorn.com/Resources/OSDev8.html) is a link to a more detailed discussion of protected mode.
 
 # 8. kernel32.c
-The file `kernel/kernel32.c` is the main entry point of the ics-os. The following steps are performed in `main()`
-  1. Program IRQ lines for timer, keyboard, and floppy [program8259()](https://github.com/srg-ics-uplb/ics-os/blob/2fded9cb5280ba7688d145195b98142772b785cf/ics-os/kernel/hardware/chips/irqhandlers.c#L99)
-  1. Set up the interrupt descriptor table [setdefaulthandlers()](https://github.com/srg-ics-uplb/ics-os/blob/2fded9cb5280ba7688d145195b98142772b785cf/ics-os/kernel/hardware/chips/irqhandlers.c#L384)
+The file  [`kernel/kernel32.c`](https://github.com/srg-ics-uplb/ics-os/blob/devel/ics-os/kernel/kernel32.c) is the main entry point of the ics-os. The following steps are performed in `main()`
+
+  1. Program IRQ lines for timer, keyboard, and floppy 
+  1. Set up the interrupt descriptor table 
   1. Obtain boot device and memory information from GRUB
-  1. Initialize memory subsystem [mem\_init()](https://github.com/srg-ics-uplb/ics-os/blob/2fded9cb5280ba7688d145195b98142772b785cf/ics-os/kernel/memory/dexmem.c#L895)
+  1. Initialize memory subsystem 
   1. Sets the current process to the kernel process `_sPCB_`. This structure will be initialized at a later stage
-  1. Setup context switch timer [dex32\_set\_timer()](https://github.com/srg-ics-uplb/ics-os/blob/2fded9cb5280ba7688d145195b98142772b785cf/ics-os/kernel/stdlib/time.c#L204)
+  1. Setup context switch timer 
   1. Initialize bridge manager
   1. Initialize virtual console manager
   1. Initialize kernel virtual console for kernel messages
